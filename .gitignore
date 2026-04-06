@@ -1,0 +1,17 @@
+# VS Code
+.vscode/
+
+# Build outputs
+*.exe
+*.out
+*.obj
+*.o
+
+# Folders
+build/
+bin/
+Debug/
+Release/
+
+# Logs
+*.log
